@@ -37,5 +37,5 @@ one over the other: v(a,b)
 
 mayor top and side-by-side below: v(h(2,3), 1)
 
-    | camera 1           |
+    |      camera 1       |
     | camera 2 | camera 3 |
