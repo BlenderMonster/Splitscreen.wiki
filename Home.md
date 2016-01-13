@@ -28,14 +28,14 @@ You can describe the layout with a very simple layout language. There are two op
 
 side-by-side: h(1,2)
 
-| camera 1 | camera 2 |
+    | camera 1 | camera 2 |
 
 one over the other: v(a,b)
 
-| camera a |
-| camera b |
+    | camera a |
+    | camera b |
 
 mayor top and side-by-side below: v(h(2,3), 1)
 
-| camera 1 |
-| camera 2 | camera 3 |
+    | camera 1           |
+    | camera 2 | camera 3 |
