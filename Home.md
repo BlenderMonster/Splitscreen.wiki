@@ -27,5 +27,7 @@ You can describe the layout with a very simple layout language. There are two op
 ## Examples:
 
 side-by-side: h(1,2)
+
 one over the other: v(a,b)
+
 mayor top and side-by-side below: v(1, h(2,3))
