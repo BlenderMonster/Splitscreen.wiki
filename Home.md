@@ -36,5 +36,5 @@ one over the other: v(a,b)
     | camera b |
 
 mayor top and side-by-side below: v(h(2,3), 1)
+![no comment](https://raw.githubusercontent.com/BlenderMonster/Splitscreen/master/src/doc/images/vertical%20with%20horizontal.png)
 
-    ![](https://raw.githubusercontent.com/BlenderMonster/Splitscreen/master/src/doc/images/vertical%20with%20horizontal.png)
