@@ -26,15 +26,14 @@ You can describe the layout with a very simple layout language. There are two op
 
 ## Examples:
 
-side-by-side: h(1,2)
+side-by-side: **h(1,2)**
 
-    | camera 1 | camera 2 |
+![h(1,2) layout image](https://raw.githubusercontent.com/BlenderMonster/Splitscreen/master/src/doc/images/horizontal.png)
 
-one over the other: v(a,b)
+one over the other: **v(a,b)**
 
-    | camera a |
-    | camera b |
+![v(1,2) layout image](https://raw.githubusercontent.com/BlenderMonster/Splitscreen/master/src/doc/images/vertical.png)
 
-mayor top and side-by-side below: v(h(2,3), 1)
-![no comment](https://raw.githubusercontent.com/BlenderMonster/Splitscreen/master/src/doc/images/vertical%20with%20horizontal.png)
+mayor top and side-by-side below: **v(h(2,3), 1)**
 
+![v(h(2,3), 1) layout image](https://raw.githubusercontent.com/BlenderMonster/Splitscreen/master/src/doc/images/vertical%20with%20horizontal.png)
